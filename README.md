@@ -2,8 +2,8 @@
 
 # 💫 Olá, seja bem-vindo!
 <br>
-🌱 Eu estou atualmente aprendendo UX/UI, análise de dados e desenvolvimento back-end<br>
-⚡ Fato curioso: tenho interesse nas áreas de direito, administração e economia
+🌱 Atualmente, trabalho com dados e tráfego pago na Pareto<br>
+⚡ Fato curioso: tenho interesse nas áreas de BI, gerenciamento de projetos e liderança
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jhess.lima) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessicamendesdelima/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jessicamendesdelima09@gmail.com) 
